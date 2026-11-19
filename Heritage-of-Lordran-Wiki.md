@@ -1,5 +1,3 @@
-# Heritage of Lordran Wiki
-
 ![Heritage of Lordran](https://raw.githubusercontent.com/Pungus/PungusSouls-Public/main/wiki/markdown/images/misc/banner.webp)
 
 A guide to everything the PungusSouls Reborn mod adds to Valheim: weapons and their real numbers, armor sets, titanite and embers, the blacksmith's upgrade ladder, new creatures and bosses, companions, locations and build pieces.
